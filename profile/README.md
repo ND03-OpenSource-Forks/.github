@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:14b8a6&height=200&section=header&text=ND03%20Open-Source%20Hub&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Curated%20%26%20Upstream-Synced%20Open-Source%20Repositories%20by%20Domain&descSize=15&descAlignY=60&descColor=99f6e4"/>
+<img width="100%" src="https://raw.githubusercontent.com/ND03-OpenSource-Forks/.github/main/profile/assets/header-wave.svg" alt="ND03 Open-Source Hub Banner" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=1500&color=2DD4BF&center=true&vCenter=true&width=700&lines=63+Curated+Open-Source+Repos+%E2%80%A2+Synced+With+Upstream;Indexed+Across+7+Engineering+Domains+for+Instant+Lookup)](https://git.io/typing-svg)
 
@@ -115,5 +115,5 @@ Organization này đóng vai trò là **Thư viện Nghiên cứu & Bản sao M�
 <br/>
 
 <div align="center">
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0284c7,100:14b8a6&height=90&section=footer"/>
+<img width="100%" src="https://raw.githubusercontent.com/ND03-OpenSource-Forks/.github/main/profile/assets/footer-wave.svg" alt="Footer" />
 </div>
